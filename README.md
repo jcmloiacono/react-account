@@ -4,7 +4,7 @@
 
 ## English
 
-A React interface prototype for displaying an account balance and a list of expenses. It uses reusable components and styled-components for its visual layout.
+A React interface prototype based on a template for displaying an account balance and a list of expenses. It uses reusable components and styled-components for its visual layout.
 
 ### Features
 
@@ -23,11 +23,11 @@ React 18, JavaScript, Create React App and styled-components. The project uses a
 
 ### Attribution
 
-The repository's package metadata lists **HarlandLohora** as author. The origin of the starting project and the scope of subsequent changes have not been independently established.
+This project is based on a template. The repository's package metadata lists **HarlandLohora** as author. The exact scope of subsequent changes has not been independently established.
 
 ## Italiano
 
-Un prototipo di interfaccia React per visualizzare il saldo di un conto e un elenco di spese. Utilizza componenti riutilizzabili e styled-components per la struttura grafica.
+Un prototipo di interfaccia React basato su un template per visualizzare il saldo di un conto e un elenco di spese. Utilizza componenti riutilizzabili e styled-components per la struttura grafica.
 
 ### Funzionalità
 
@@ -46,4 +46,4 @@ React 18, JavaScript, Create React App e styled-components. Il progetto usa una 
 
 ### Attribuzione
 
-I metadati del pacchetto indicano **HarlandLohora** come autore. L'origine del progetto iniziale e l'entità delle modifiche successive non sono state accertate in modo indipendente.
+Questo progetto si basa su un template. I metadati del pacchetto indicano **HarlandLohora** come autore. L'entità delle modifiche successive non è stata accertata in modo indipendente.
